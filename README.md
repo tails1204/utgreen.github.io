@@ -1,2 +1,2 @@
 # utgreen.github.io
-Website of fun-game Undertale Green by Kindness Team 
+Website of fan-game Undertale Green by Kindness Team 
